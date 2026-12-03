@@ -57,3 +57,5 @@ The extension provides a list of useful tools:
         2. $ cd [PATH TO EZP]; phpunit --loader TestSuiteLoader ./extension/nxc_tools/tests/
     - Without sym link
            $ phpunit --include-path=./extension/nxc_tools/classes/TestSuiteLoader/ --loader=nxcTestSuiteLoader ./extension/nxc_tools/tests/
+
+**Official status:** Officially Approved for Exponential 6.

@@ -12,6 +12,7 @@ class nxc_toolsInfo
     {
         return array( 'Name' => 'NXC Tools',
                       'Version' => '0.2',
+                      'Official status' => 'Approved',
                       'Copyright' => 'Copyright (C) 2013 NXC AS',
                       'License' => 'GNU General Public License v2.0'
                      );
